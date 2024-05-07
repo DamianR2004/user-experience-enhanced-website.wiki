@@ -1,3 +1,11 @@
+# 15 April
+
+Op deze dag is er met de mensen van Funda gekeken welke states er moeten worden gebruikt. Ik was deze dag ziek en was er daardoor helaas niet bij. Hieronder heb ik wel een foto neergezet vaan het resultaat:
+
+
+![Image (2)](https://github.com/DamianR2004/user-experience-enhanced-website/assets/144007686/981b36ba-7cd8-40b7-8ddd-5efc8b37c002)
+
+
 # 22 April
 
 Op deze dag kregen we uitleg over hoe je een website op het gebied van performance kan verbeteren. Ik heb voornamelijk gefocust op het inladen van de fotos op mijn pagina.

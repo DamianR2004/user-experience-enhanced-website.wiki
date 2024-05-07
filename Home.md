@@ -1,9 +1,22 @@
 # 15 April
 
+## Analyseren
+
 Op deze dag is er met de mensen van Funda gekeken welke states er moeten worden gebruikt. Ik was deze dag ziek en was er daardoor helaas niet bij. Hieronder heb ik wel een foto neergezet vaan het resultaat:
 
 
 ![Image (2)](https://github.com/DamianR2004/user-experience-enhanced-website/assets/144007686/981b36ba-7cd8-40b7-8ddd-5efc8b37c002)
+
+
+# 17 April
+
+## Ontwerpen
+
+Ik ben bezig geweest met hetzelfde element, dus heb ik geen nieuwe schetsen gemaakt.
+
+https://github.com/DamianR2004/the-web-is-for-everyone-interactive-functionality/wiki#ontwerpen
+
+
 
 
 # 22 April
